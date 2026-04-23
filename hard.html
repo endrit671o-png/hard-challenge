@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="animation">Start</button>
+    <div id="animationdiv" style="width: 100px; height: 100px; background-color: red;"></div>
+
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+    $('#animation').click(function(){
+        $('#animationdiv')
+        .animate({width:"300px"})
+        .css('background-color','green')
+        .slideUp()
+        .delay(2000)
+        .slideDown();
+        });
+
+
+</script>
+</body>
+</html>
